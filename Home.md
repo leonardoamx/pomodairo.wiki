@@ -25,13 +25,13 @@ Pomodairo is freeware and will remain free. However if you find Pomodairo useful
 
 ## Screenshots ##
 
-![Mini mode](etc/pomodairo_mini.png)
+![Mini mode](/etc/pomodairo_mini.png)
 Pomodairo Client mini view (version 1.9):
 
-![Standard view](etc/pomodairo.png)
+![Standard view](/etc/pomodairo.png)
 Pomodairo Client (version 1.7):
 
-![Tasklist](etc/pomodairo_tasklist.png)
+![Tasklist](/etc/pomodairo_tasklist.png)
 Pomodairo Client with tasklist (version 1.7): 
 
 
