@@ -1,5 +1,3 @@
-# FAQ
-
 ### What does E P U I stand for? ###
 E = Estimated pomodoros
 P = Pomodors used so far
